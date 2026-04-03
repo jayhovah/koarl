@@ -1,0 +1,276 @@
+@charset "UTF-8";
+@import "common.css";
+
+.hero-section {
+  position: relative;
+  min-height: 80vh;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at 50% 50%, rgba(238, 253, 255, 0.35) 0%, rgb(243, 250, 255) 75%);
+  padding-top: 80px;
+  /* 헤더 공간 확보 */
+}
+
+.hero-text-area {
+  margin-bottom: 60px;
+  /* 통계 카드와의 간격 */
+}
+
+.hero-text-area h1 {
+  font-size: 3rem;
+  line-height: 1.5;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.content-wrapper {
+  text-align: center;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.main-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.main-header p {
+  font-size: 1.1rem;
+  color: #818181;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* 버튼 */
+.cta-button {
+  display: inline-block;
+  margin-top: 50px;
+  background: #58b7f7;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  background: #2684ff;
+}
+
+.faq-section {
+  padding: 80px 0;
+  background-color: #fff;
+  font-family: 'Pretendard', sans-serif;
+}
+
+.faq-container {
+  max-width: 1200px;
+  /* 좀 더 넉넉하게 조정 */
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  /* 두 영역 사이 간격 확대 */
+  padding: 100px 20px;
+  /* 상하 여백을 늘려 여유 공간 확보 */
+  align-items: flex-start;
+  /* 두 요소의 머리를 맞춤 */
+}
+
+/* 왼쪽 FAQ 영역 */
+.faq-list-area {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.accordion details {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 15px 0;
+}
+
+.accordion summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: #444;
+}
+
+.accordion summary::after {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border-bottom: 2px solid #666;
+  border-right: 2px solid #666;
+  transform: rotate(45deg);
+  transition: 0.3s;
+}
+
+.accordion details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.answer {
+  padding-top: 15px;
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* 오른쪽 문의 카드 */
+.contact-card {
+  flex: 0.8;
+  min-height: 380px;
+  background-color: #000;
+  border-radius: 24px;
+  padding: 50px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-sub {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.contact-desc {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 35px;
+}
+
+.contact-tel {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.contact-content a:hover {
+  color: #2684ff;
+  transition: 0.3s;
+}
+
+/* 카드 내부 보라색 그래픽 포인트 */
+.card-graphic {
+  position: absolute;
+  bottom: -50px;
+  right: -40px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #58b7f7 0%, rgba(0, 0, 0, 0) 70%);
+  filter: blur(20px);
+  opacity: 0.8;
+  border-radius: 50%;
+}
+
+
+.news-ticker-container {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  /* 아주 연한 배경 */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  overflow: hidden;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  z-index: 50;
+}
+
+.ticker-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* 왼쪽 'NOTICE' 라벨 포인트 */
+.ticker-label {
+  background: #2684ff;
+  color: #fff;
+  padding: 0 20px;
+  height: 50px;
+  line-height: 50px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  z-index: 60;
+  white-space: nowrap;
+  box-shadow: 10px 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* 흐르는 트랙 */
+.ticker-track {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.ticker-items {
+  display: flex;
+  white-space: nowrap;
+  animation: ticker-slide 30s linear infinite;
+  /* 속도 조절 가능 */
+}
+
+.ticker-items li {
+  padding: 0 40px;
+}
+
+.ticker-items li a {
+  color: #585858;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.ticker-items li a:hover {
+  color: #2684ff;
+  /* 호버 시 보라색으로 강조 */
+}
+
+/* 무한 루프 애니메이션 핵심 */
+@keyframes ticker-slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+    /* 전체 너비의 절반만큼 이동 */
+  }
+}
+
+/* 마우스 올리면 일시 정지 (선택 사항) */
+.ticker-track:hover .ticker-items {
+  animation-play-state: paused;
+}
+
+
+/* 반응형 모바일 대응 */
+@media (max-width: 768px) {
+  .faq-container {
+    flex-direction: column;
+  }
+
+  .contact-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

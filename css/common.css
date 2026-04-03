@@ -1,0 +1,180 @@
+@charset "UTF-8";
+@import "reset.css";
+@import "all.min.css";
+
+
+body,
+html {
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.top-nav {
+  position: fixed;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 30px);
+  max-width: 1400px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+}
+
+.glass-header {
+  background: rgba(255, 255, 255, 0.1); 
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header-container {
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444444; /* 기본 색상 */
+  font-size: 0.85rem;
+  transition: color 0.4s;
+}
+
+.nav-links a:hover {
+  color: #2684ff; /* 호버 시 색상 */
+}
+
+.header-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* 아이콘 스타일 (임시) */
+.icon-user, .icon-join {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* === [MODIFIED] 이전 히어로 섹션 스타일 수정 === */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  /* 배경 그라데이션 구체 (수정됨) */
+  background: radial-gradient(circle at 50% 50%, rgba(100, 30, 255, 0.35) 0%, rgba(0, 0, 0, 1) 75%);
+  padding-top: 60px; /* 헤더 높이만큼 여백 확보 */
+}
+
+
+
+/* 기본 스타일 */
+.main-footer {
+  background-color: #4a4a4a; /* 이미지와 유사한 다크 그레이 */
+  color: #c0c0c0; /* 옅은 회색 텍스트 */
+  padding: 60px 0 30px 0;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 상단 배치 (로고/정보 vs 메뉴) */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+/* 로고 및 카피라이트 */
+.footer-logo img {
+  height: 80px;
+}
+
+.copyright {
+  font-size: 11px;
+  margin-bottom: 30px;
+}
+
+.company-info p {
+  margin: 2px 0;
+}
+
+/* 우측 상단 네비게이션 */
+.footer-nav {
+  display: flex;
+  gap: 40px;
+  margin-top: 10px;
+}
+
+.footer-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* 하단 영역 (구분선 및 약관) */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* 연한 가로줄 */
+  padding-top: 20px;
+  display: flex;
+  justify-content: flex-end; /* 오른쪽 정렬 */
+}
+
+.bottom-links a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.bottom-links a:hover {
+  color: #fff;
+}
+
+.divider {
+  margin: 0 10px;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* 반응형 대응 */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .footer-nav {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}
